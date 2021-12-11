@@ -1,0 +1,69 @@
+#+TITLE: Questions
+
+* Ansible
+
+Wie starte ich mit Ansible?
+ - simple inventory file + test mit ping (default: /etc/ansible/hosts)
+ - simple ansible.cfg
+ - simple playbook.yaml
+
+Wie kann ich lokale Tasks ausführen?
+Wie funktionieren Blocks mit verschiedenen Hosts?
+Wie ein neues Modul anlegen und nutzen?
+Wie beschleunige ich Ansible? (Mitogen)
+Wie kann ich Rolen und Module aus git Repos wiederverwenden?
+
+* How to set global GNOME settings
+
+Wie zeichne ich Konfigurationsänderungen auf?
+Wie wende ich global und lokale Konfigurationsänderungen an?
+
+* NixOS
+
+Wie aktualisiere ich die VagrantBox von 17.03 zu 21.05?
+
+* Docker
+
+Wie kann ich eine root shell öffnen? (-u 0)
+
+* Bash
+
+Wie substring?
+https://www.gnu.org/software/bash/manual/html_node/Shell-Parameter-Expansion.html
+Wie restore set +-e?
+https://unix.stackexchange.com/questions/310957/how-to-restore-the-value-of-shell-options-like-set-x/310963
+set +o; eval "$oldstate"
+
+* C programming
+
+ Wie aktualisiere ich die library-Links im Linux-System (nicht dev links)?
+ =ldconfig= https://www.lifewire.com/ldconfig-linux-command-4093742
+ Wie ermittle ich die Standard Library-Pfade? =c -v -m32 /dev/null=
+
+* RPM
+
+Wie installierte Dateien eines RPMs anzeigen? =rpm -ql pkg-name=
+
+* hacks
+
+Wie kann man eine Datei ohne curl oder wget downloaden?
+#+begin_src shell
+HOST=sslcrl.bmwgroup.net
+PORT=80
+DOCUMENT=/pki/BMW_Trusted_Certificates_Latest.pem
+exec 3<>/dev/tcp/$HOST/$PORT
+sed $'s/$/\r/' >&3 <<EOF
+GET $DOCUMENT HTTP/1.1
+Host: $HOST
+Connection: close
+
+EOF
+(cat <&3; echo)>ca-bundle.pem
+#+end_src
+
+* deb/dpkg
+
+How to confirm all dialogs in dpkg? =export DEBIAN_...=noninteractive=
+Show package content? =dpkg -L package-name=
+Show package of file? =dpkg -S /file=
+Wie ermittle ich installierte Pakete über alle Architekturen? =dpkg -l 'libncur*'=
