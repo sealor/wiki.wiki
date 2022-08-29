@@ -67,3 +67,13 @@ How to confirm all dialogs in dpkg? =export DEBIAN_...=noninteractive=
 Show package content? =dpkg -L package-name=
 Show package of file? =dpkg -S /file=
 Wie ermittle ich installierte Pakete über alle Architekturen? =dpkg -l 'libncur*'=
+
+* Keyboard key repeat rate and delay
+
+How to check? =xset -q=
+How to set? =xset r rate 350 35=
+
+* How to disable shortcut overriding by websites in Firefox?
+
+- set =permissions.default.shortcuts=2= in about:config
+  https://support.mozilla.org/en-US/questions/1241294
