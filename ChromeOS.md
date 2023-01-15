@@ -1,6 +1,6 @@
 # Chromebook
 
-HP Chromebook 14a - blooglet/octopus - Gemini Lake - R79 (2020-02-28)
+HP Chromebook 14a-na0 - blooglet/octopus - Gemini Lake - R79 (2020-02-28)
 
 # Links
 
