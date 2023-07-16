@@ -2,7 +2,7 @@
 
 Example:
 
-[user](https://github.com/user) wants to merge X commits into [sealor:master](https://github.com/sealor/my-repo/tree/master) from [user:master](https://github.com/user/my-repo/tree/master)
+[user](https://github.com/user) wants to merge X commits into [sealor:main](https://github.com/sealor/my-repo/tree/main) from [user:main](https://github.com/user/my-repo/tree/main)
 
 ```
 # assume new commits in branch "user-main"
