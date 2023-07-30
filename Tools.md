@@ -1,0 +1,2 @@
+- https://nixsanctuary.com/free-disposable-linux-shell-vps-cloud-services/
+  - https://blog.thc.org/disposable-root-servers
