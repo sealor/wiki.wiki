@@ -16,3 +16,10 @@ Move 3 Physical Extends from offset 0 to free space at offset 7680:
 ```
 pvmove --alloc anywhere /dev/mapper/nvme0n1p8_crypt:0+3 /dev/mapper/nvme0n1p8_crypt:7680
 ```
+
+# Extend Logical Volume and file system
+
+Extend Logical Volume to free space and increase file system size:
+```
+lvextend --resizefs -l +100%FREE /dev/vgname/lvname
+```
