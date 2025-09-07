@@ -1,3 +1,22 @@
+# Change Pipewire sink
+```
+$ wpctl status
+PipeWire 'pipewire-0' [1.4.6, pipewire@nixos, cookie:1174434406]
+ └─ Clients:
+...
+Audio
+ ├─ Devices:
+ │      43. USB Audio and HID                   [alsa]
+ │      44. Built-in Audio                      [alsa]
+ │  
+ ├─ Sinks:
+ │      42. Built-in Audio Digital Stereo (HDMI) [vol: 0.40]
+ │  *   52. USB Audio and HID Analog Stereo     [vol: 0.40]
+...
+
+$ wpctl set-default 42
+```
+
 # Capture audio output
 
 **Install tools:**
