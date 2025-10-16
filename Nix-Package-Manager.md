@@ -17,7 +17,9 @@ Optional: Pin version in Nix Registry
 
 # Debug Package Build
 
-source: <https://jade.fyi/blog/debugging-nix-package-building/>
+source:
+- <https://jade.fyi/blog/debugging-nix-package-building/>
+- <https://sldr.se/posts/2024/12/overriding-for-fun-and-profit/>
 
 1. Create package override
 ```
