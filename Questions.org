@@ -29,16 +29,22 @@ Wie kann ich eine root shell öffnen? (-u 0)
 * Bash
 
 Wie substring?
+
 https://www.gnu.org/software/bash/manual/html_node/Shell-Parameter-Expansion.html
+
 Wie restore set +-e?
+
+=set +o; eval "$oldstate"=
+
 https://unix.stackexchange.com/questions/310957/how-to-restore-the-value-of-shell-options-like-set-x/310963
-set +o; eval "$oldstate"
 
 * C programming
 
- Wie aktualisiere ich die library-Links im Linux-System (nicht dev links)?
- =ldconfig= https://www.lifewire.com/ldconfig-linux-command-4093742
- Wie ermittle ich die Standard Library-Pfade? =c -v -m32 /dev/null=
+Wie aktualisiere ich die library-Links im Linux-System (nicht dev links)? =ldconfig=
+
+https://www.lifewire.com/ldconfig-linux-command-4093742
+
+Wie ermittle ich die Standard Library-Pfade? =c -v -m32 /dev/null=
 
 * RPM
 
