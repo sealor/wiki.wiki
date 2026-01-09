@@ -76,3 +76,12 @@ $ nix develop --impure --expr 'with import <nixpkgs> {}; (callPackage ./jujutsu.
 $ cd /tmp/nix-build-jujutsu-0.30.0.drv-0/source/
 $ cargoNextestHook
 ```
+
+# Check availability of package in binary cache
+
+```
+$ nix path-info --closure-size --eval-store auto --store https://cache.nixos.org 'github:nixos/nixpkgs/76eec3925eb9bbe193934987d3285473dbcfad50#rustup'
+don't know how to build these paths:
+  /nix/store/dnij1lxz3fq0qnlygxfqk8gzjs8md1zr-rustup-1.28.2.drv
+/nix/store/w3hyqp287l6j790wn81x8chj5bcb69wb-rustup-1.28.2	   79720712
+```
